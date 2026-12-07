@@ -2,10 +2,10 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "GitHub Blue Eye",
+      "name": "Blue Eye",
       "type": "debugpy",
       "request": "launch",
-      "program": "${workspaceFolder}/github_blue_eye.py",
+      "program": "${workspaceFolder}/blue_eye.py",
       "console": "integratedTerminal",
       "justMyCode": true
     }

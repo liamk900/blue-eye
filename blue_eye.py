@@ -1,4 +1,4 @@
-"""Run GitHub Blue Eye, a real-time blue ASCII eye rendered with OpenCV."""
+"""Run Blue Eye, a real-time blue ASCII eye rendered with OpenCV."""
 
 from bisect import bisect_right
 from contextlib import contextmanager
@@ -16,7 +16,7 @@ import numpy as np
 from python_globe import Globe, WIDTH, HEIGHT
 from python_scene import Scene
 
-TITLE = "GitHub Blue Eye"
+TITLE = "Blue Eye"
 FRAME_INTERVAL = 1 / 60
 
 
@@ -246,7 +246,7 @@ def play(wait):
         motion.update(0)
         draw()
         cv2.setMouseCallback(TITLE, on_mouse)
-        print("GitHub Blue Eye   R: reference/live   G: glitch   Space: pause   Esc: close", flush=True)
+        print("Blue Eye   R: reference/live   G: glitch   Space: pause   Esc: close", flush=True)
         previous = time.perf_counter()
         deadline = previous
         while True:

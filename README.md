@@ -1,4 +1,4 @@
-# GitHub Blue Eye
+# Blue Eye
 
 An ice-blue iris follows your cursor across a field of silver glyphs. The pupil shifts as the eye moves, and bands of blue interference cut through the image. Rendered in real time with Python, NumPy, and OpenCV.
 
@@ -17,7 +17,7 @@ Use Python 3.10 or later on a desktop with a graphical display. From the project
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe github_blue_eye.py
+.\.venv\Scripts\python.exe blue_eye.py
 ```
 
 **macOS or Linux**
@@ -25,7 +25,7 @@ py -m venv .venv
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python github_blue_eye.py
+.venv/bin/python blue_eye.py
 ```
 
 In VS Code, open this folder with the Python extension installed. After setup, choose `.venv` under **Python: Select Interpreter**. Press **Ctrl+Shift+B** to run or **F5** to debug.
