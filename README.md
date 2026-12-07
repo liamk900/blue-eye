@@ -2,7 +2,11 @@
 
 An ice-blue iris follows your cursor across a field of silver glyphs. The pupil shifts as the eye moves, and bands of blue interference cut through the image. Rendered in real time with Python, NumPy, and OpenCV.
 
-![Blue Eye looking around and blinking, with the noah.tech signature in the upper right](assets/blue-eye.gif)
+**[Launch the interactive browser demo →](https://liamk900.github.io/blue-eye/)**
+
+Move your pointer or drag to guide the eye. Click or tap to blink. The demo also has glitch and pause controls.
+
+[![Blue Eye looking around and blinking, with the noah.tech signature in the upper right](assets/blue-eye.gif)](https://liamk900.github.io/blue-eye/)
 
 ## Run locally
 
